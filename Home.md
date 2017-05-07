@@ -7,7 +7,7 @@ This project aims to create a useful way to access the university restaurant usi
 The full project Requirements can be found [here](https://github.com/EEL7323/rocket/wiki/Requirements).
 
 The team is:
-*[Bruno Eiterer](https://github.com/brunoeiterer)
-*[Bruno Griep](https://github.com/brunogriep)
-*[Elço Santos Jr](https://github.com/esantosjr)
-*[Matheus Frata](https://github.com/mfrata)
+* [Bruno Eiterer](https://github.com/brunoeiterer)
+* [Bruno Griep](https://github.com/brunogriep)
+* [Elço Santos Jr](https://github.com/esantosjr)
+* [Matheus Frata](https://github.com/mfrata)
