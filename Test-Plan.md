@@ -49,7 +49,7 @@ It should appear a table format with the columns (id, name, credit)
 
 To view the employees table type the following command:
 
-`select * from employees
+`select * from employees`
 
 It should appear a table format with the columns (id, name, password)
 
