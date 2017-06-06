@@ -43,4 +43,4 @@
 ### Server
 1. There will be a database based in PostgresSQL.
 2. The credit information is registered also on a web server through a web page using an PostgresSQL database. This information is synchronized from time to time with the smart phone and with the UFSC card.
-3.The web server allows employees to top up users refectory account.
+3. The web server allows employees to top up users refectory account.
