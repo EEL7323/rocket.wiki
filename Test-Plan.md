@@ -8,12 +8,20 @@
 * The "get" function members will be tested by reading the default values and sending them via UART to a PC.
 * The "set" and "remove" function members will be tested by overwriting the default values, reading them using the "get" functions and sending them via UART to a PC.  
     >Embedded Board Requirement 1.ii
+### Checking if a user has sufficient credit
+* One of the default students in the list will have 0 credits. When the request for the user gets to the board it must be denied (red led turned on).
+    >Embedded Board Requirement 1.iii
+    >System Requirement 2
 ### Captcha
 * To test the captcha generator, the three GPIOS will be connected to a oscilloscope to verify the logic level. The test executor will send several unlock commands to the Embedded Board and check if a random value is generated each time in the GPIOS.  
     >Embedded Board Requirement 1.iv
+    >System Requirement 5
 ### Turnstile Unlock
 * To test the turnstile unlock, the executor will send several unlock commands to the Embedded Board, the Embedded Board will then generate a captcha code and the excecutor will then use buttons to enter the captcha read and will verify through a led if the turnstile has been unlocked.
     >Embedded Board Requirement 1.v
+### Synchronize with Host Computer from time to time
+* The board will write data to the Host Computer and read it back. After reading it, the data will be sent via UART to a PC to be verified.
+    >Embedded Board Requirement 1.vi
 
 
 ## APP
