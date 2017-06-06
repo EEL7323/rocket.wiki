@@ -2,7 +2,7 @@
 
 ## Embedded Board
 ### User Demand Routine  
-A 3.3V voltage signal will be applied to the GPIO and the green LED will be turned on to indicated the demand has been received.  
+* A 3.3V voltage signal will be applied to the GPIO and the green LED will be turned on to indicated the demand has been received.  
 ### Data Structures  
 * The "get" function members will be tested by reading the default values and sending them via UART to a PC.
 * The "set" and "remove" function members will be tested by overwriting the default values, reading them using the "get" functions and sending them via UART to a PC.  
