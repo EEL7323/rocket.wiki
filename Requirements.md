@@ -20,10 +20,11 @@
 1. The EB software has to:
     1. receive a user’s demand (from a smart phone or UFSC card);
     2. store all received information in a local data structure;
-        1. Double linked List to save the current people at the RU.
-        2. Double linked List to sync with the server.
+        1. Doubly linked List to save the current people at the RU.
+        2. Doubly linked List to sync with the server.
         3. Store how many people are in the RU.
     3. check if an unlock command has been received (user has sufficient credit);
+    4. generate a Captcha code displayed in the turnstile (the Captcha will be simulated with 3 GPIOS)
     4. unlock the turnstile (in case an unlock command has been received);
     5. synchronize with the host computer from time to time.
 2. The turnstile will be simulated with leds
