@@ -22,6 +22,11 @@
 ### Synchronize with Host Computer from time to time
 * The board will write data to the Host Computer and read it back. After reading it, the data will be sent via UART to a PC to be verified.
     >Embedded Board Requirement 1.vi
+### APP communication
+* The board will communicate with the app between an UART Channel, given that Bluetooth Module transmit and receive data by an uart channel. The APP will send one command for any different action, to log the app will send a command which value is 0, to the board understand that the registry will send soon. If registry is valid the board send 1 to the app, otherwise the board send 0.
+* To require the RU access, app sends command 1, if the registry is value and have credit, the board will return the number of students inside RU, and open turnstile. 
+
+>Embedded Board Requirement 1.vii
 
 
 ## APP
