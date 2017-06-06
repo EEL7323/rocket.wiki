@@ -27,3 +27,7 @@
 ## APP
 
 ## Server
+### Communication with Embedded Board
+> System requirement 3
+
+With a FTDI open a serial console in a computer with 9600 baudrate. Send the string "w05010r05". The number 10 should appear in the screen
