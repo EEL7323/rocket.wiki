@@ -23,11 +23,10 @@
         1. Doubly linked List to save the current people at the RU.
         2. Doubly linked List to sync with the server.
         3. Store how many people are in the RU.
-    3. check if an unlock command has been received (user has sufficient credit);
-    4. generate a Captcha code displayed in the turnstile (the Captcha will be simulated with 2 GPIOS)
-    4. unlock the turnstile (in case an unlock command has been received);
-    5. synchronize with the host computer from time to time.
-2. The turnstile will be simulated with leds
+    3. check if user has sufficient credit;
+    4. generate a Captcha code displayed in the turnstile (the Captcha will be simulated with 2 GPIOS);
+    5. unlock the turnstile (in case an unlock command has been received, will be simulated with leds);
+    6. synchronize with the host computer from time to time.
 
 ### APP
 1. The APP must:
