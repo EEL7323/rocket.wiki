@@ -31,3 +31,18 @@
 > System requirement 3
 
 With a FTDI open a serial console in a computer with 9600 baudrate. Send the string "w05010r05". The number 10 should appear in the screen
+
+### Database 
+> Server requirements 1 and 2
+
+In a computer with a linux and postgres installed and in the same network(LAN) of the raspberry pi, open a terminal and type the following command.
+
+`psql -h 192.168.1.60 -d rocket_server -U mfrata`
+
+Then the password: `sudofrata`
+
+Then to view the students table the following command:
+
+`select * from students`
+
+It should appear a table format with the columns ....finish
