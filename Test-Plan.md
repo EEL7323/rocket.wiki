@@ -45,4 +45,20 @@ Then to view the students table the following command:
 
 `select * from students`
 
-It should appear a table format with the columns ....finish
+It should appear a table format with the columns (id, name, credit)
+
+To view the employees table type the following command:
+
+`select * from employees
+
+It should appear a table format with the columns (id, name, password)
+
+### Web Site
+> Server requirements 3 and 4
+
+In a computer in the same LAN as the raspberrypi, open a web browser and go to rocket.local or 192.168.1.60.
+
+* At the Login page type:`ufsc` for username and `sudoufsc` for password.
+* In the search field type `05`.
+* At the student page, in the update credit field type 30 and hit the button "update".
+* The credit of the student 05 should be 30 now.
