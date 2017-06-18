@@ -1,3 +1,5 @@
+#System Description
+
 ![Product Tree](https://github.com/EEL7323/rocket/blob/master/doc/product_tree.png)
 
 The image above shows the product tree of the RU System Access. From that we can see the the system is divides into three main parts:
@@ -20,6 +22,9 @@ From time to time the MSP synchronizes with the server at the raspberry pi
 
 The full requirements can be seen [here](https://github.com/EEL7323/rocket/wiki/Requirements).
 
+Each part description:
 
+
+#Team Responsibilities and WBS
 
 
