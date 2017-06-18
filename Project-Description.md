@@ -1,4 +1,4 @@
-#System Description
+# System Description
 
 ![Product Tree](https://github.com/EEL7323/rocket/blob/master/doc/product_tree.png)
 
@@ -25,6 +25,6 @@ The full requirements can be seen [here](https://github.com/EEL7323/rocket/wiki/
 Each part description:
 
 
-#Team Responsibilities and WBS
+# Team Responsibilities and WBS
 
 
