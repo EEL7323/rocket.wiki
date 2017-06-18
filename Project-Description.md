@@ -36,3 +36,4 @@ We used the [Projects](https://github.com/EEL7323/rocket/projects/1) tab on gith
 
 Each task is a issue/card on the board that came of the WBS below:
 
+![WBS](https://github.com/EEL7323/rocket/blob/master/doc/wbs.png)
