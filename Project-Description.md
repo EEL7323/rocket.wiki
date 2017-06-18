@@ -27,4 +27,8 @@ Each part description:
 
 # Team Responsibilities and WBS
 
+describe about the projects tabs on github
 
+describe about each one resp
+
+image of the wbs
