@@ -22,9 +22,6 @@ From time to time the MSP synchronizes with the server at the raspberry pi
 
 The full requirements can be seen [here](https://github.com/EEL7323/rocket/wiki/Requirements).
 
-Each part description:
-
-
 # Team Responsibilities and WBS
 
 describe about the projects tabs on github
