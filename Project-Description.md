@@ -22,10 +22,17 @@ From time to time the MSP synchronizes with the server at the raspberry pi
 
 The full requirements can be seen [here](https://github.com/EEL7323/rocket/wiki/Requirements).
 
-# Team Responsibilities and WBS
+# Project Management
 
-describe about the projects tabs on github
+To manage the project we assigned responsabilities to each one of the members:
+* [Bruno Eiterer](https://github.com/brunoeiterer) - Embedded Board and its communication with server
+* [Bruno Griep](https://github.com/brunogriep) - Embedded Board and its communication with the app
+* [Elço Santos Jr](https://github.com/esantosjr) - Smartphone APP
+* [Matheus Frata](https://github.com/mfrata) - Server
 
-describe about each one resp
+Also each member has to do the documentation, test planning and test execution of your module.
 
-image of the wbs
+We used the [Projects](https://github.com/EEL7323/rocket/projects/1) tab on github to control our tasks.
+
+Each task is a issue/card on the board that came of the WBS below:
+
