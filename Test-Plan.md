@@ -34,16 +34,13 @@
 > APP requirement 1.iii
 > System Requirement 4
 
-Send a transition request to the board and insert the captcha showed on the LEDS. If the code inserted is equals the captcha, send a open command to the board to open the turnstile. Some wrong values should be inserted to test the communication behavior.
+Send a transition request to the board and insert the captcha showed on the LEDS. If the code inserted is equals the captcha, send an open command to the board to open the turnstile. Some wrong values should be inserted to test the communication behavior.
 
 > APP requirement 1.i
 
 Send a valid registration to the board to access the APP system and verify if the number of people in the refectory showed is the same of the real value.
 
-### Communication with Database
-> APP requirement 1.ii
-
-Request a credit recharge sending a value to the database and verify if the field is updated.
+Request a credit recharge sending a value to the board and verify if the variable was updated successfully.
 
 ## Server
 ### Communication with Embedded Board
