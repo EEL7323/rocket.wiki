@@ -31,10 +31,10 @@
 
 ## APP
 ### Communication with Embedded Board
-
 Connect automatically with the embedded board when the application is started.
 
 > APP requirement 1.i
+
 Send a valid registration to the board to access the APP system and verify if the number of people in the refectory showed is the same of the real value.
 
 Guarantee that the value is sent just after the communication is succesful established with the board.
