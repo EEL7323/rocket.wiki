@@ -29,4 +29,6 @@ Used to provide the functionality of enter and leave the restaurant.
 
 ## Smartphone App functionality
 
+When the app starts, the discovery to the bluetooth board begins automatically. At the first time, when both devices aren't paired, this process might take around 30 seconds, because the user must insert the PIN code to allow the connection with another device. Otherwise, if the bluetooth board already is paired with the smartphone, the bluetooth connection occurs in a few seconds. When the app is closed, this connection is killed.
+
 ![Sequence diagram](https://github.com/EEL7323/rocket/blob/master/doc/sequenceDiagramAPP.png)
