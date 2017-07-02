@@ -8,7 +8,7 @@ The image below is an [use case diagram](https://en.wikipedia.org/wiki/Use_case_
 
 In this project the [QtCreator](https://www.qt.io/ide/) was used as IDE of development, allowing the use of C++ as main programming language and generating the facility of the interface creation.
 
-## Smartphone App funcionality
+## Smartphone App structure
 
 The smartphone app is divided in five classes, that are responsible to do all system work properly.
 
@@ -26,3 +26,7 @@ Its main funcionalities are: search for the bluetooth board; pair and connect to
 Responsible to made the interaction between APP and embedded board the recharge the credits user.
 * Transition  
 Used to provide the functionality of enter and leave the restaurant. 
+
+## Smartphone App functionality
+
+![Sequence diagram](https://github.com/EEL7323/rocket/blob/master/doc/sequenceDiagramAPP.png)
