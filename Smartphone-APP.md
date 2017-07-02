@@ -19,7 +19,7 @@ The [class diagram](https://en.wikipedia.org/wiki/Class_diagram) above shows not
 * Login  
 Responsible to read and validate (throught a bluetooth connection with the embedded board) the user registration.
 * OpionsHandler  
-This class shows the user options that the system provide, like: transition, recharge and people using RU services.
+This class shows the user options that the system provide, that are: transition, recharge and people using RU services.
 * Bluetooth  
 Its main funcionalities are: search for the bluetooth board; pair and connect to it; send and receive messages to and from the board.
 * Recharge  
