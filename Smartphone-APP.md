@@ -23,6 +23,6 @@ This class shows the user options that the system provide, like: transition, rec
 * Bluetooth  
 Its main funcionalities are: search for the bluetooth board; pair and connect to it; send and receive messages to and from the board.
 * Recharge  
-
+Responsible to made the interaction between APP and embedded board the recharge the credits user.
 * Transition  
-erwe
+Used to provide the functionality of enter and leave the restaurant. 
