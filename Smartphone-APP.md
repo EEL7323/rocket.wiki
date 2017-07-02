@@ -31,4 +31,9 @@ Used to provide the functionality of enter and leave the restaurant.
 
 When the app starts, the discovery to the bluetooth board begins automatically. At the first time, when both devices aren't paired, this process might take around 30 seconds, because the user must insert the PIN code to allow the connection with another device. Otherwise, if the bluetooth board already is paired with the smartphone, the bluetooth connection occurs in a few seconds. When the app is closed, this connection is killed.
 
+After this, the user is allowed to insert his registration and login into APP. This process includes send the registration to the board throught bluetooth to be validated. A response is sent to the smartphone, and if the registration exists on the data sctruture, the user is redirected to the option handler window.
+
+The following image demonstrates well how the objects interact with each other inside the smartphone app.
+
 ![Sequence diagram](https://github.com/EEL7323/rocket/blob/master/doc/sequenceDiagramAPP.png)
+
