@@ -39,11 +39,8 @@ The system is divided in 10 classes, shown below:
  Set system clock.
 
 * Watchdog  
- Set board watchdog.
-
-
-
-
-
+ Set board watchdog.  
+  
+## Embedded Board functionality
 
 ![Sequence Diagram](https://github.com/EEL7323/rocket/blob/master/doc/sequenceDiagramEmbeddedBoard.png)
