@@ -1,1 +1,5 @@
 The embedded board has the objective of control the access to RU and updating users info on the data structure and synchronize with server. That means, it controls the requests from smartphone app and the card.
+
+The image below is an [use case diagram](https://en.wikipedia.org/wiki/Use_case_diagram) that demonstrates better the interaction between card, app and server.
+
+![Use case](https://github.com/EEL7323/rocket/blob/master/doc/Embedded_board_use_case_diagram.png)
