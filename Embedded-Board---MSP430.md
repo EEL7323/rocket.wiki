@@ -1,6 +1,1 @@
-brief description about the msp430 functionalities
-
-discussion about the used data structure
-
-class diagram and sequence images and referenced on the text
-
+The embedded board has the objective of control the access to RU and updating users info on the data structure and synchronize with server. That means, it controls the requests from smartphone app and the card.
