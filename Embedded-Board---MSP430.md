@@ -4,7 +4,7 @@ The image below is an [use case diagram](https://en.wikipedia.org/wiki/Use_case_
 
 ![Use case](https://github.com/EEL7323/rocket/blob/master/doc/Embedded_board_use_case_diagram.png)
 
-In this project is used [MSP430 board](http://www.ti.com/lsds/ti/microcontrollers-16-bit-32-bit/msp/overview.page?HQS=msp430) from [Texas Instruments](www.ti.com)
+In this project is used [MSP430 board](http://www.ti.com/lsds/ti/microcontrollers-16-bit-32-bit/msp/overview.page?HQS=msp430) from [Texas Instruments](http://www.ti.com/).
 
 ## Embedded Board Structure
 The system is divided in 10 classes, shown below:
