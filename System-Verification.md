@@ -21,7 +21,7 @@
 |  1 |Inspection| Pass |
 |  2 |Inspection| Pass |
 |  3 |Integration Test| |
-|  4 |Integration Test| |
+|  4 |Integration Test| Pass |
 
 ### Embedded Board
 
