@@ -7,8 +7,8 @@
 |  3 |Integration Test| |
 |  4 |Integration Test| |
 |  5 |Intergraion Test| |
-|  6 |Integration Test| |
-|  7 |Integration Test| |
+|  6 |Integration Test| | Pass
+|  7 |Integration Test| | Pass
 
 ***
 
