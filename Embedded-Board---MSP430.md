@@ -3,3 +3,5 @@ The embedded board has the objective of control the access to RU and updating us
 The image below is an [use case diagram](https://en.wikipedia.org/wiki/Use_case_diagram) that demonstrates better the interaction between card, app and server.
 
 ![Use case](https://github.com/EEL7323/rocket/blob/master/doc/Embedded_board_use_case_diagram.png)
+
+In this project the [MSP430 board] (http://www.ti.com/lsds/ti/microcontrollers-16-bit-32-bit/msp/overview.page?HQS=msp430) from [Texas Instruments](www.ti.com)
