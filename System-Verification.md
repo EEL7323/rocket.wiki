@@ -2,7 +2,7 @@
 
 | Requirement | Method | Pass/Fail |
 |:-----------:|:------:|:---------:|
-|  1 |Intergraion Test| |
+|  1 |Intergration Test| |
 |  2 |Integration Test| |
 |  3 |Integration Test| |
 |  4 |Integration Test| |
