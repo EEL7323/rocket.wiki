@@ -33,10 +33,8 @@
     1. Show the total of people in the refectory (real time information)
     2. Top up the user refectory account
     3. Get access to the refectory (during opening hours only)
-    4. Use of finger print access to identify the smart phone’s owner (person who bought the refectory credits)
 2. The smart phone app will send the unlock signal to the EB only if:
-    1. The finger print read belongs to the smart phone’s owner.
-    2. The user has enough credit.
+    1. The user has enough credit.
 3. The APP will be developed using IDE Qt Creator, QtWidgets mode.
 
 ### Server
