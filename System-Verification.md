@@ -38,12 +38,10 @@
 
 | Requirement | Method | Pass/Fail |
 |:-----------:|:------:|:---------:|
-|  1.i |Unit Test| |
-|  1.ii |Unit Test| |
-|  1.iii |Unit Test| |
-|  1.iv |Unit Test| |
-|  2.i |Unit Test| |
-|  2.ii |Unit Test| |
+|  1.i |Unit Test| Pass |
+|  1.ii |Unit Test| Pass |
+|  1.iii |Unit Test| Pass |
+|  2.i |Unit Test| Pass |
 |  3 |Inspection| Pass |
 
 ### Server
