@@ -2,12 +2,12 @@
 
 | Requirement | Method | Pass/Fail |
 |:-----------:|:------:|:---------:|
-|  1 |Intergration Test| |
-|  2 |Integration Test| |
-|  3 |Integration Test| |
-|  4 |Integration Test| |
-|  5 |Intergraion Test| |
-|  6 |Integration Test| Pass |
+|  1 |Intergration Test| Pass* |
+|  2 |Integration Test| Pass |
+|  3 |Integration Test| Fail |
+|  4 |Integration Test| Pass*|
+|  5 |Intergraion Test| Pass |
+|  6 |Integration Test| Pass*|
 |  7 |Integration Test| Pass |
 
 ***
@@ -20,19 +20,19 @@
 |:-----------:|:------:|:---------:|
 |  1 |Inspection| Pass |
 |  2 |Inspection| Pass |
-|  3 |Integration Test| |
+|  3 |Integration Test| Pass |
 |  4 |Integration Test| Pass |
 
 ### Embedded Board
 
 | Requirement | Method | Pass/Fail |
 |:-----------:|:------:|:---------:|
-|  1.i |Unit Test| |
-|  1.ii |Unit Test| |
-|  1.iii |Unit Test| |
-|  1.iv |Unit Test| |
-|  1.v |Unit Test| |
-|  1.vi |Unit Test| |
+|  1.i |Unit Test| Pass |
+|  1.ii |Unit Test| Pass*|
+|  1.iii |Unit Test| Pass|
+|  1.iv |Unit Test| Fail*|
+|  1.v |Unit Test| Pass |
+|  1.vi |Unit Test| Fail |
 
 ### APP
 
