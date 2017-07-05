@@ -41,7 +41,7 @@ The system is divided in 10 classes, shown below:
 * Watchdog  
  Set board watchdog.  
   
-## Embedded Board functionality
+## Embedded Board Sequence Diagram
 
 Text here
 ![Sequence Diagram](https://github.com/EEL7323/rocket/blob/master/doc/sequenceDiagramEmbeddedBoard.png)
